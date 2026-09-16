@@ -124,6 +124,7 @@ const traducciones = {
         h1BlogTecnico: "Blog Técnico",
 
         // Posts
+        pHomenaje:"Petición motera, trofeo ruta cabo Norte de 12.480 km con inscripción personalizada. <br>Todo un placer",
         pTeseracto: "¿Recuerdas el teseracto? Nuestro último proyecto de escritorio.",
         pCopaFutbol2026: "Hemos hecho la Copa del Mundo de fútbol para que, cuando llegara el momento, pudiéramos alzarla con orgullo. ¡Y así ha sido!",
         pDJ: "Nos propusieron un proyecto muy chulo para una tabla de mezclas.",
@@ -233,6 +234,7 @@ const traducciones = {
         h1BlogTecnico: "Blog Tècnic",
 
         // Posts
+        pHomenaje:"Petició motera, trofeu ruta cap Nord de 12.480 km amb inscripció personalitzada. <br>Tot un plaer",
         pTeseracto: "Recordes el tesseracte? El nostre últim projecte d'escriptori.",
         pCopaFutbol2026: "Hem fet la Copa del Món de futbol perquè, quan arribés el moment, la poguéssim alçar amb orgull. I així ha estat!",
         pDJ: "Ens van proposar un projecte molt xulo per a una taula de mescles.",
