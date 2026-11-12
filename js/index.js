@@ -62,7 +62,7 @@ const traducciones = {
 
         // Portada
         h1Portada: "Impresión 3D Personalizada",
-        pPortada: "Diseña y pide tu pieza personalizada con calidad profesional.<br>(Web en construcción, disculpa las molestias)",
+        pPortada: "Diseña y pide tu pieza personalizada con calidad profesional.<br>(Web en construcción, solo atendemos consultas por email y WhatsApp, disculpa las molestias)",
         btnTecnico: "Técnico",
         btnBlogTecnico: "Blog Técnico",
 
@@ -172,7 +172,7 @@ const traducciones = {
 
         // Portada
         h1Portada: "Impressió 3D Personalitzada",
-        pPortada: "Dissenya i demana la teva peça personalitzada amb qualitat professional.<br>(Web en construcció, disculpa les molèsties)",
+        pPortada: "Dissenya i demana la teva peça personalitzada amb qualitat professional.<br>(Web en construcció, només atenem consultes per correu electrònic i WhatsApp, disculpa les molèsties)",
         btnTecnico: "Tècnic",
         btnBlogTecnico: "Blog Tècnic",
 
