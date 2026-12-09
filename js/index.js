@@ -124,8 +124,12 @@ const traducciones = {
         h1BlogTecnico: "Blog Técnico",
 
         // Posts
+        pCristo: "Para estos dias navideños, hemos hecho la figura de Cristo",
+        pIT: "En Halloween hicimos una de las impresiones más terroríficas: Pennywise, el payaso.",
+        pMetalGear: "Un cosplayer vino a pedirnos unos soportes para su cosplay de Snake, de Metal Gear Solid.",
         pHomenaje:"Petición motera, trofeo ruta cabo Norte de 12.480 km con inscripción personalizada. <br>Todo un placer",
         pTeseracto: "¿Recuerdas el teseracto? Nuestro último proyecto de escritorio.",
+        pNoviaCadaver: "Figura de La novia cadáver terminada y pintada para una persona muy especial.",
         pCopaFutbol2026: "Hemos hecho la Copa del Mundo de fútbol para que, cuando llegara el momento, pudiéramos alzarla con orgullo. ¡Y así ha sido!",
         pDJ: "Nos propusieron un proyecto muy chulo para una tabla de mezclas.",
         pLlaverosImanes: "Representación de los tipos de Merchandaising que mas hacemos.",
@@ -139,7 +143,6 @@ const traducciones = {
         pBetyBoop: "Figuras de todo tipo y tamaño, dinos que quieres y seguro lo encontraremos, no los diseñamos pero sabemos quien lo hace muy bien. <br>En este caso la Betty Boop ",
         pGuitarrista: "Guitarrista",
         pGohan: "Figura de Gohan Bestia",
-        pNoviaCadaver: "Figura terminada de la Novia cadaver pintada",
         pNaruto: "Figura de Naruto por piezas",
         pNarutoVideo: "Figura de Naruto terminada",
 
@@ -234,8 +237,12 @@ const traducciones = {
         h1BlogTecnico: "Blog Tècnic",
 
         // Posts
+        pCristo: "Per a aquests dies nadalencs, hem fet una figura de Crist.",
+        pIT: "Per Halloween vam fer una de les impressions més terrorífiques: en Pennywise, el pallasso.",
+        pMetalGear: "Un cosplayer va venir a demanar-nos uns suports per al seu cosplay de Snake, de Metal Gear Solid.",
         pHomenaje:"Petició motera, trofeu ruta cap Nord de 12.480 km amb inscripció personalitzada. <br>Tot un plaer",
         pTeseracto: "Recordes el tesseracte? El nostre últim projecte d'escriptori.",
+        pNoviaCadaver: "Figura de La núvia cadàver acabada i pintada per a una persona molt especial.",
         pCopaFutbol2026: "Hem fet la Copa del Món de futbol perquè, quan arribés el moment, la poguéssim alçar amb orgull. I així ha estat!",
         pDJ: "Ens van proposar un projecte molt xulo per a una taula de mescles.",
         pLlaverosImanes: "Representació dels tipus de marxandatge que més fem.",
@@ -249,11 +256,11 @@ const traducciones = {
         pBetyBoop: "Figures de tota mena i mida. Digues-nos què vols i segur que ho trobarem. No les dissenyem nosaltres, però sabem qui ho fa molt bé. <br>En aquest cas, la Betty Boop.",
         pGuitarrista: "Guitarrista",
         pGohan: "Figura de Gohan Bèstia",
-        pNoviaCadaver: "Figura acabada de la Núvia Cadàver pintada",
         pNaruto: "Figura de Naruto per peces",
         pNarutoVideo: "Figura de Naruto acabada",
 
         // Posts Tecnicos
+        
         pPiezaExtrusion: "Peça de suport d'eixos",
         pSoporteSensor: "Suport de sensor",
         pBobinadorFilamento: "Bobinador de filament",
