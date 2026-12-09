@@ -147,6 +147,11 @@ const traducciones = {
         pNarutoVideo: "Figura de Naruto terminada",
 
         // Posts Tecnicos
+        pUSB:"Gravipes, diseño e impresión de una caja protectora para Raspberry Pi Pico y adaptador Micro USB.",
+        pSoporteSilla:"Soporte para silla. Diseño e impresión de una pieza original, con postprocesado, para una silla muy especial.",
+        pLlaveInglesa:"Llave inglesa impresa funcional.",
+        pPeineArroz:"Peine para una máquina de arroz. Diseño, copia e impresión de un peine cortador para una máquina de arroz. Conseguimos solucionar el problema y evitar que la máquina estuviera parada.",
+        pJerro:"Hemos hecho una fieza para completar el trozo que faltaba y ha quedado perfecto",
         pPiezaExtrusion: "Pieza de soporte de ejes",
         pSoporteSensor: "Soporte de sensor",
         pBobinadorFilamento: "Bobinador de filamento",
@@ -260,7 +265,11 @@ const traducciones = {
         pNarutoVideo: "Figura de Naruto acabada",
 
         // Posts Tecnicos
-        
+        pUSB: "Gravipes, disseny i impressió d'una caixa protectora per a Raspberry Pi Pico i adaptador Micro USB.",
+        pSoporteSilla: "Suport per a cadira. Disseny i impressió d'una peça original, amb postprocessament, per a una cadira molt especial.",
+        pLlaveInglesa: "Clau anglesa impresa i totalment funcional.",
+        pPeineArroz: "Pinta per a una màquina d'arròs. Disseny, còpia i impressió d'una pinta talladora. Vam aconseguir solucionar el problema i evitar que la màquina estigués aturada.",
+        pJerro: "Hem fabricat una peça per completar la part que faltava i el resultat ha quedat perfecte.",
         pPiezaExtrusion: "Peça de suport d'eixos",
         pSoporteSensor: "Suport de sensor",
         pBobinadorFilamento: "Bobinador de filament",
