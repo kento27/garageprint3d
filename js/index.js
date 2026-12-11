@@ -242,7 +242,7 @@ const traducciones = {
         h1BlogTecnico: "Blog Tècnic",
 
         // Posts
-        pCristo: "Per a aquests dies nadalencs, hem fet una figura de Crist. cristorey",
+        pCristo: "Per a aquests dies nadalencs, hem fet una figura de Crist.",
         pIT: "Per Halloween vam fer una de les impressions més terrorífiques: en Pennywise, el pallasso.",
         pMetalGear: "Un cosplayer va venir a demanar-nos uns suports per al seu cosplay de Snake, de Metal Gear Solid.",
         pHomenaje:"Petició motera, trofeu ruta cap Nord de 12.480 km amb inscripció personalitzada. <br>Tot un plaer",
