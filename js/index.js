@@ -124,6 +124,7 @@ const traducciones = {
         h1BlogTecnico: "Blog Técnico",
 
         // Posts
+        pCocheTeledirijido: "Un cliente nos pidió un recambio para un coche teledirigido con una historia muy especial. Este coche pasó de su abuelo a su padre y ahora, gracias a esta reparación, puede disfrutarlo la tercera generación de la familia: su hijo.",
         pCristo: "Para estos dias navideños, hemos hecho la figura de Cristo",
         pIT: "En Halloween hicimos una de las impresiones más terroríficas: Pennywise, el payaso.",
         pMetalGear: "Un cosplayer vino a pedirnos unos soportes para su cosplay de Snake, de Metal Gear Solid.",
@@ -242,6 +243,7 @@ const traducciones = {
         h1BlogTecnico: "Blog Tècnic",
 
         // Posts
+        pCocheTeledirijido: "Un client ens va demanar un recanvi per a un cotxe teledirigit amb una història molt especial. Aquest cotxe va passar del seu avi al seu pare i ara, gràcies a aquesta reparació, en pot gaudir la tercera generació de la família: el seu fill.", 
         pCristo: "Per a aquests dies nadalencs, hem fet una figura de Crist.",
         pIT: "Per Halloween vam fer una de les impressions més terrorífiques: en Pennywise, el pallasso.",
         pMetalGear: "Un cosplayer va venir a demanar-nos uns suports per al seu cosplay de Snake, de Metal Gear Solid.",
